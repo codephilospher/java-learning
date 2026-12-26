@@ -2,8 +2,13 @@ import java.util.Scanner;
 class phase3{
     public static void main(String args[]){
         Scanner input= new Scanner(System.in);
+
         //conditional statement 
+
+        System.out.println("\t\t*** Conditonal Statements ***");
+        System.out.print("Enter First NO: ");
         int Num1= input.nextInt();
+         System.out.print("Enter Second NO: ");
         int Num2= input.nextInt();
         if(Num1==Num2){
             System.out.println("BOth are equal");
@@ -17,8 +22,45 @@ class phase3{
         else{
             System.out.println("Enter valid number");
         }
+
+        // switch case statement
+        
+        System.out.println("\t\t***Switch Case***");
+        System.out.print("Enter First NO: ");
+        double operand1= input.nextInt();
+        System.out.print("Enter Second NO: ");
+        double operand2= input.nextInt();
+        System.out.print("Enter your operator +,-,*,/: ");
+        char operator= input.next().charAt(0);
+        switch(operator){
+            case '+':
+                System.out.println("Sum of "+operand1+"+"+operand2+" is:"+(operand1+operand2));
+                break;
+            case '-':
+                 System.out.println("Diff of "+operand1+"-"+operand2+" is:"+(operand1-operand2));
+                break;
+            case '*':
+                System.out.println("product of "+operand1+"*"+operand2+" is:"+(operand1*operand2));
+                break;
+            case '/':
+                if(operand2!=0){
+                 System.out.println("Quotient of "+operand1+"/"+operand2+" is:"+(operand1/operand2));
+                break;
+                }
+                else{
+                    System.out.println("Cannot Divide by Zero");
+                    break;
+                }
+
+
+            default:
+                System.out.println("Invalid input");
+        }
+      
+
+
         
 
-
+input.close();
     }
 }
