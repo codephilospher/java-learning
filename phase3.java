@@ -76,6 +76,16 @@ class phase3{
         System.out.println("Number is "+no);
         no++;
       }while(no<11);
+      // Table using loop
+      System.out.println("\t\t**Table**");
+      System.out.print("Enter No: ");
+      int table= input.nextInt();
+      int simple=1;
+      while(simple<11){
+        System.out.println(table+" * "+simple+" = "+(table*simple));
+        simple++;
+
+      }
 
 
         
