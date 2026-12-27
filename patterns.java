@@ -79,6 +79,16 @@ public class patterns {
         numbers=1;
         System.out.println();
     }
+    // Floyd triangle
+    int num=1;
+    System.out.println("FLoyd's Triangle");
+    for(int i8=1; i8<=value; i8++){
+        for(int j8=1; j8<=i8;j8++){
+            System.out.print(" "+num);
+            num++;
+        }
+        System.out.println();
+    }
 
       
 
