@@ -69,6 +69,16 @@ public class patterns {
         numbers=1;
         System.out.println();
     }
+    // Inverted Half pyramid With Numbers
+    System.out.println("*Inverted Half pyramid with Numbers*");
+    for(int i7=1;i7<=value;i7++){
+        for(int j7=value;j7>=i7;j7--){
+            System.out.print(numbers);
+            numbers++;
+        }
+        numbers=1;
+        System.out.println();
+    }
 
       
 
