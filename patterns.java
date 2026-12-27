@@ -13,8 +13,26 @@ public class patterns {
             }
             System.out.print("\n");
         }
+        //Hollow Rectangle
+        System.out.println("*Hollw Rectangle*");
+        int position= input.nextInt();
+        for(int i2=1;i2<=position;i2++){
+            for(int j2=0;j2<position+1;j2++){
+                if(i2==1||i2==position||j2==0||j2==position){
+                    System.out.print("*");
+                }
+                else{
+                    System.out.print(" ");
+                }
+                
+            
+                
+            }
+            System.out.println();
+        }
+      
 
-
+input.close(); 
     }
-    
+   
 }
