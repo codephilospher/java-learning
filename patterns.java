@@ -30,6 +30,14 @@ public class patterns {
             }
             System.out.println();
         }
+        //Half pyramid Pattern 
+        System.out.println("*Half pyramid*");
+        for(int i3=1;i3<=value;i3++){
+            for(int j3=1;j3<=i3;j3++){
+                System.out.print("*");
+            }
+            System.out.println();
+        }
       
 
 input.close(); 
