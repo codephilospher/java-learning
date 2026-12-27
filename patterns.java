@@ -47,7 +47,7 @@ public class patterns {
             System.out.println();
         }
         // Rotated Inverted Half pyramid
-        System.out.println("* Rotated Inverted Half pyramid*");
+        System.out.println("*Rotated Inverted Half pyramid*");
         for(int i5=1;i5<=value;i5++){
             for(int k=1;k<=value-i5;k++){
                 System.out.print(" ");
@@ -56,6 +56,17 @@ public class patterns {
                 System.out.print("*");
 
         }
+        System.out.println();
+    }
+    // Half pyramid with Numbers
+    System.out.println("*Half pyramid with Numbers*");
+    int numbers=1;
+    for(int i6=1;i6<=value;i6++){
+        for(int j6=1;j6<=i6;j6++){
+            System.out.print(numbers);
+            numbers++;
+        }
+        numbers=1;
         System.out.println();
     }
 
