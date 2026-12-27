@@ -89,6 +89,39 @@ public class patterns {
         }
         System.out.println();
     }
+    // o-1 Triangle
+    System.out.println("0-1 Triangle");
+    //int no=0;
+    for(int i9=1; i9<=value; i9++){
+        for(int j9=1; j9<=i9;j9++){
+            if(((i9%2==0) && (j9%2!=0))||(i9%2!=0)&&(j9%2==0)){
+            System.out.print("0");
+            }
+            else{
+                System.out.print("1");
+            }
+
+            
+        }
+        System.out.println();
+    }
+    // o-1 Triangle
+    System.out.println("0-1 Triangle");
+    //int no=0;
+    for(int i9=1; i9<=value; i9++){
+        for(int j9=1; j9<=i9;j9++){
+            int sum=19+j9;
+            if(sum%2==0){
+            System.out.print("1");
+            }
+            else{
+                System.out.print("0");
+            }
+
+            
+        }
+        System.out.println();
+    }
 
       
 
