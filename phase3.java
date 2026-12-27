@@ -56,7 +56,26 @@ class phase3{
             default:
                 System.out.println("Invalid input");
         }
-      
+
+        // loop Statement 
+      System.out.println("\t\t**For Loop**");
+      for(int Number=1; Number<11; Number++){
+        System.out.println("Number is: "+Number);
+      }
+      // while loop
+      System.out.println("\t\t**While Loop**");
+      int Num=1;
+      while(Num<11){
+        System.out.println("Number is: "+Num);
+        Num++;
+      }
+      // DO-while loop
+      System.out.println("\t\t**DO-while loop**");
+      int no=1;
+      do{
+        System.out.println("Number is "+no);
+        no++;
+      }while(no<11);
 
 
         
