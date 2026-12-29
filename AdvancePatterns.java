@@ -1,0 +1,43 @@
+import java.util.Scanner;
+public class AdvancePatterns {
+    static void main(String args[]){
+        Scanner input=new Scanner(System.in);
+        System.out.println("\t\t**Advance Patterns**");
+        //ButterFly
+        System.out.println("**Butterfly**");
+        int n=input.nextInt();
+        //upper-Half
+        for(int i=1; i<=n; i++){
+            
+            for(int j=1;j<=i;j++){
+                System.out.print("*");
+
+            }
+            for(int k=1;k<=2*(n-i);k++){
+                System.out.print(" ");
+            }
+            for(int l=1;l<=i;l++){
+                System.out.print("*");
+            }
+            System.out.println();     
+        }
+        //lower-Half
+            for(int i=1; i<=n; i++){
+            
+            for(int j=n;j>=i;j--){
+                System.out.print("*");
+
+            }
+            for(int k=2;k<2*i;k++){
+                System.out.print(" ");
+            }
+            for(int l=n;l>=i;l--){
+                System.out.print("*");
+            }
+            System.out.println();     
+        }
+     
+input.close();
+    }
+    
+}
