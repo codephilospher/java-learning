@@ -37,7 +37,7 @@ public class AdvancePatterns {
             System.out.println();     
         }
         // Solid Rhombus
-        System.out.println("Solid Rhombus");
+        System.out.println("*Solid Rhombus*");
         for(int i=1;i<=n;i++){
             for(int k=1;k<=n-i;k++){
                 System.out.print(" ");
@@ -46,6 +46,18 @@ public class AdvancePatterns {
                 System.out.print("*");
             }
             System.out.println();
+        }
+        //NUmber Pyramid
+        System.out.println("*Number Pyramid*");
+        for(int i=1;i<=n;i++){
+            for(int k=1;k<=n-i;k++){
+                System.out.print(" ");
+            }
+            for(int j=1;j<=i;j++){
+                System.out.print(i+" ");
+            }
+            System.out.println();
+            
         }
      
 input.close();
