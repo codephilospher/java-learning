@@ -4,7 +4,12 @@ class phase4{
         System.out.println("Sum of "+n+" and "+m+" is :"+(n+m));
         return;
     }
- 
+    public static int Factorial(int n){
+        if(n==1){
+            return 1;
+        }
+        return n*Factorial(n-1);
+    }
     
     public static void main(String args[]){
         System.out.println("\t\t**Functions**");
@@ -14,7 +19,8 @@ class phase4{
         double n=4;
         double m=3;
         Sum2numbers(num1, num2);
-      
+        System.out.println("Factorial of "+num2 +" : "+Factorial(num2));
+        
         input.close();
 
     }
