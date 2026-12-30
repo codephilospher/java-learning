@@ -10,6 +10,9 @@ class phase4{
         }
         return n*Factorial(n-1);
     }
+    public static Double power(Double n, Double m){
+        return Math.pow(n,m);
+    }
     
     public static void main(String args[]){
         System.out.println("\t\t**Functions**");
@@ -20,7 +23,7 @@ class phase4{
         double m=3;
         Sum2numbers(num1, num2);
         System.out.println("Factorial of "+num2 +" : "+Factorial(num2));
-        
+        System.out.println("Power of"+ n +"over"+ m+"= "+power(n,m));
         input.close();
 
     }
