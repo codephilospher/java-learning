@@ -29,7 +29,23 @@ class phase5{
             if(search==arr[i]){
                 System.out.println("Index of "+search+" is "+i);
             }
+        
         }
+        // 2-D array
+        System.out.println("\t\t**2-D Array");
+        int rows=input.nextInt();
+        int col=input.nextInt();
+        //Declaration
+        int array[][]=new int[rows][col];
+        //input
+        for(int i=0; i<rows;i++){
+            for(int j=0; j<col; j++){
+                array[i][j]=input.nextInt();
+            }
+        }
+
+        
+
         input.close();
     
 
