@@ -15,6 +15,8 @@ class phase5{
             System.out.println(num[i]);
           
         }
+        //Index fetching System
+        System.out.println("*Index fetching System*");
         System.out.println("Input no of elements");
         int number=input.nextInt();
         int arr[]=new int[number];
@@ -40,7 +42,16 @@ class phase5{
         //input
         for(int i=0; i<rows;i++){
             for(int j=0; j<col; j++){
+                 System.out.print("Enter your element: ");
+            
                 array[i][j]=input.nextInt();
+               
+            }
+        }
+        //output
+         for(int i=0; i<rows;i++){
+            for(int j=0; j<col; j++){
+               System.out.println("your elements at index "+"("+i+","+j+")"+" is "+array[i][j]);
             }
         }
 
