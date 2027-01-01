@@ -6,6 +6,11 @@ public class practice {
         System.out.print("Enter Your Name: ");
         String Name = input.nextLine();
         System.out.println("\tWelcome Master: "+Name+"!");
+        System.out.print("What youu Want to learn:");
+        String what= input.nextLine();
+        System.out.println("you want to learn "+what);
+
+
 
     }
     
